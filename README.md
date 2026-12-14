@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/3-sig_white.png">
-    <img src="assets/4-sig_black.png" alt="" width="627">
-  </picture>
+  <img src="assets/2-profile_sig-8a054162.png" alt="Hamada Zakaria signature" width="627">
 </p>
 
 نبني ما يحتاجه الجميع في يومه لنجعل يومنا مليء بالإحسان والمودة وطيب القلب
